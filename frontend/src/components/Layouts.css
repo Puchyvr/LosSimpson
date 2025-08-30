@@ -1,0 +1,81 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px 8px 20px;
+}
+header img{
+    width: 200px;
+}
+nav a{
+    text-decoration: none;
+    margin-right: 16px;
+    font-size: 20px;
+    color: #F8F8F2;
+}
+.banner{
+    background-image: url(../assets/Banner/banner.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.banner-contenido{
+    backdrop-filter: blur(8px);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.banner-img{
+    padding: 16px;
+}
+.banner-img img{
+    width: 100%;
+}
+.banner-texto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.banner-texto h1{
+    font-size: 50px;
+}
+.banner-texto p{
+    font-size: 25px;
+}
+.contenedor-cards{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 16px;
+    gap: 16px;
+    justify-content: center;
+}
+.card{
+    background-color: #F8F8F2;
+    width: 300px;
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.contenido-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contenido-card button{
+    border: none;
+    background-color: #FF1493;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 20px;
+    width: 100%;
+    cursor: pointer;
+}
+.contenedor-cards button:hover{
+    color: #F8F8F2;
+    background-color: #1B1B1B;
+    transition: 0.3s;
+}
+.botones{
+    display: flex;
+    width: 100%;
+}
